@@ -7,7 +7,7 @@ As we're still so new to React, we first built all our functionality in one file
 
 # Wins
 
-### Had two front-ends
+### Had two front-ends
 By the end of the day we had two applications running - both connecting to our API. This was a really satisfying feeling - one of the most satisfying up to this point in my Makers process 
 
 # Close of Play
