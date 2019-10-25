@@ -4,9 +4,12 @@ This wiki is designed to track our learning throughout the process of building o
 
 We've split each part of the wiki into different sections-
 
-Wins - Moments when we've overcome challenges
+### Wins 
+Moments when we've overcome challenges
 
-Struggles - Situations that we couldn't overcome immediately
+### Struggles
+Situations that we couldn't overcome immediately
 
-Close of Play - Where we reached at the end of every day
+### Close of Play
+Where we reached at the end of every day
 
