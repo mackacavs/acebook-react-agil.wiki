@@ -1,0 +1,1 @@
+We spent our first day attempting to set-up a React 'thin-slice'. This involved gathering data from our API and displaying it on the screen.
