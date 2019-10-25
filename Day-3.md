@@ -1,15 +1,14 @@
-Today we added more functionality to our React app - update and add. We also split our React front-end into our own project which allowed us to create a production version
+Today we added more functionality to our React app - update and add. We also split our React front-end into our own directory which allowed us to create a production version
 
-Challenges
-Capturing Error Messages
-One of the issues we've faced is error messages - more specifically how to retrieve data from our api call that explains what error message has occurred
+# Challenges
 
-From submission vs Button submission
-We've struggled how to retrieve data from different submission types. In the end we found it easiest to use state in order to access data rather than using an id on any of the form elements
+### Using Components
+As we're still so new to React, we first built all our functionality in one file. This meant our state only accessible within you file. Although we managed to develop a working app we were all aware that this was not a sustainable solution and was creating problems that wold have to be overcome further down the line
 
-Wins
-Added Bootstrap
-We added bootstrap to our application. This was a much easier process than connecting it through rails
+# Wins
 
-Close of Play
-By the end of the day we managed to display our data on our screen and we also added a delete button to each post. This delete button successfully deleted the post from our database and updated the screen.
+### Had two front-ends
+By the end of the day we had two applications running - both connecting to our API. This was a really satisfying feeling - one of the most satisfying up to this point in my Makers process 
+
+# Close of Play
+We now have two apps running and connecting to the same API. Unfortunately, the code we currently have feels a bit 'hackey', meaning it may need to be refactored before we move any further forward with our application.
